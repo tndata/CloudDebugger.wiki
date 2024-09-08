@@ -1,7 +1,7 @@
 # HTTP(s) Request Logger
 
 ## Overview
-This tool lets you view all the requests made to the CloudDeubbugger application. This tool will not only log all the HTML page requests as well as all internal requests, including authentication, health, and other requests.
+This tool lets you view all the requests made to the CloudDeubbugger application. This tool will not only log all the HTML page requests but also all internal requests, authentication, health, and other requests.
 
 
 
