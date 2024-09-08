@@ -23,7 +23,7 @@ The `UseRequestBodyCapture` middleware is a helper middleware that captures the 
 To prevent the logs from becoming overloaded, the following requests are ignored:
 * `/favicon.ico`
 * `/robots.txt`
-* `/requestlog`
+* `/requestlog/*`
 
 Additionally, requests for files with the following extensions are ignored:
 `.css`, `.js`, `.png`, `.jpg`, `.jpeg`, `.gif`, `.ico`, `.svg`, `.woff`, `.woff2`, `.ttf`, `.eot`, `.map`
