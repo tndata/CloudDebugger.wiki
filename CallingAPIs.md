@@ -9,3 +9,4 @@ This tool is useful for:
 - Testing distributed tracing using OpenTelemetry.
 - Testing service dependency maps and distributed tracing charts in Application Insights.
 - Ensuring that logging mechanisms capture relevant data during external API interactions.
+
