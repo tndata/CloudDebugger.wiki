@@ -3,12 +3,12 @@ Welcome to the CloudDebugger wiki!
 
 
 ### HTTP tools
-[[Current Request viewer|CurrentRequestViewer]]
-[[Request logger|RequestLogger]]
+* [[Current Request viewer|CurrentRequestViewer]]
+* [[Request logger|RequestLogger]]
 
 
 ### Storage tools
-[[Redis Explorer|RedisExplorer]]
+* [[Redis Explorer|RedisExplorer]]
 
 
 
