@@ -7,7 +7,7 @@ This tool provides tools for Azure App Services.
 
 
 ### Show the file system
-This tool will show the content of the most essential paths in an App Service, including:
+This tool will show the content of the most essential directories in an App Service, including:
 * Home directory
 * Temp directory
 * Application Directory
