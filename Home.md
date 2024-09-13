@@ -8,6 +8,8 @@ Welcome to the CloudDebugger wiki!
 * [[REST API|RESTAPI]]
 * [[Calling external APIs|CallingAPIs]]
 
+### Compute tools
+* [[App Services|AppServices]]
 
 ### Storage tools
 * [[Redis Explorer|RedisExplorer]]
