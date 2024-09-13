@@ -14,5 +14,10 @@ This tool will show the content of the most essential directories in an App Serv
 
 This is useful for exploring what is stored on the file system.
 
+### Local cache
+This tool will display details about the App Services Local Cache feature, if it enabled or not. 
+
+For more details about the local cache, visit: [Azure App Services Local Cache Overview](https://learn.microsoft.com/en-us/azure/app-service/overview-local-cache)
+
 
 
