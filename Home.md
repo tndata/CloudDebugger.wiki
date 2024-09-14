@@ -14,6 +14,10 @@ Welcome to the CloudDebugger wiki!
 ### Storage tools
 * [[Redis Explorer|RedisExplorer]]
 
+### Identity
+* [[DefaultAzureCredentials|DefaultAzureCredentials]]
+* [[Credentials Eventlog|CredentialsEventLog]]
+* [[Token caching|TokenCaching]]
 
 
 
