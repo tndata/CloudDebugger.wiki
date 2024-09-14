@@ -17,7 +17,9 @@ Welcome to the CloudDebugger wiki!
 ### Identity
 * [[DefaultAzureCredentials|DefaultAzureCredentials]]
 * [[Credentials Eventlog|CredentialsEventLog]]
-* [[Token caching|TokenCaching]]
+* [[Token Caching|TokenCaching]]
+* [[Token Explorer|TokenExplorer]]
+
 
 
 
