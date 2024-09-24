@@ -20,6 +20,11 @@ Welcome to the CloudDebugger wiki!
 * [[Token Caching|TokenCaching]]
 * [[Token Explorer|TokenExplorer]]
 
+### Diagnostics and system information
+* [[Runtime Details|Diagnostics]]
+* [[EnvironmentVariables|Diagnostics]]
+* [[Network|Diagnostics]]
+
 
 
 
