@@ -10,7 +10,7 @@ In ASP.NET Core, log-level filtering can vary across different logging categorie
 
 
 ## How It Works
-* Log Levels: The tool will write the same log message at each of the six logging levels. This allows you to ensure that messages are correctly logged based on your application's log-level configuration.
-* Log Categories: You can specify a custom logging category (e.g., MyApp.Controllers.HomeController). This helps to validate that your logs are being captured and handled appropriately within different parts of your application.
+* **Log Levels**: The tool will write the same log message at each of the six logging levels. This allows you to ensure that messages are correctly logged based on your application's log-level configuration.
+* **Log Categories**: You can specify a custom logging category (e.g., MyApp.Controllers.HomeController). This helps to validate that your logs are being captured and handled appropriately within different parts of your application.
 
 Use this tool to verify that your application's logging configuration is set up to capture all necessary log levels and categories.
