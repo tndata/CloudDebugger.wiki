@@ -2,4 +2,4 @@
 The Cloud Debugger provides the following Blob Storage tools:
 
 * [[Access blobs|BlobStorage-AccessBlobs]]
-* [[App Services|AppServices]]
+* [[Create a user delegation SAS token|BlobStorage-delegationToken]]
