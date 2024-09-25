@@ -12,6 +12,7 @@ Welcome to the CloudDebugger wiki!
 * [[App Services|AppServices]]
 
 ### Storage tools
+* [[BlobStorage|BlobStorage]]
 * [[Redis Explorer|RedisExplorer]]
 
 ### Identity
