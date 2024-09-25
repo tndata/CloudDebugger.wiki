@@ -25,6 +25,9 @@ Welcome to the CloudDebugger wiki!
 * [[EnvironmentVariables|Diagnostics]]
 * [[Network|Diagnostics]]
 
+### Logging
+* [[Write a message to the log|Logging]]
+* [[Log Analytics Workspace|LogWorkspace]]
 
 
 
