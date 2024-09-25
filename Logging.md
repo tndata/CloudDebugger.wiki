@@ -1,7 +1,7 @@
 # Write a message to the log
 
 ## Overview
-This tool lets you send HTTP requests to external REST APIs directly from within this service.
+This tool will write a message to each of the 6 different log levels (Trace, Debug, Information, Warning, Error, Critical).
 
 ## Purpose
 This tool is useful for:
