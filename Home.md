@@ -33,6 +33,6 @@ Welcome to the CloudDebugger wiki!
 * [[Log Analytics Workspace|LogWorkspace]]
 
 ### Other
-* [[Caching|Caching]]
+* [[Caching and CDN|Caching]]
 
 
