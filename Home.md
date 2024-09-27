@@ -24,7 +24,9 @@ Welcome to the CloudDebugger wiki!
 ### Diagnostics and system information
 * [[Runtime Details|Diagnostics]]
 * [[EnvironmentVariables|Diagnostics]]
+* [[Errors|Errors]]
 * [[Network|Diagnostics]]
+
 
 ### Logging
 * [[Write a message to the log|Logging]]
