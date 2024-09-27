@@ -27,10 +27,13 @@ Welcome to the CloudDebugger wiki!
 * [[Errors|Errors]]
 * [[Network|Diagnostics]]
 
-
 ### Logging
 * [[Write a message to the log|Logging]]
 * [[Log Analytics Workspace|LogWorkspace]]
+
+### Event and messaging
+* [[Event Grid|EventGrid]]
+
 
 ### Other
 * [[Caching and CDN|Caching]]
