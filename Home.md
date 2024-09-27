@@ -32,5 +32,7 @@ Welcome to the CloudDebugger wiki!
 * [[Write a message to the log|Logging]]
 * [[Log Analytics Workspace|LogWorkspace]]
 
+### Other
+* [[Caching|Caching]]
 
 
