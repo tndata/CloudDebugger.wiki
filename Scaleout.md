@@ -16,20 +16,19 @@ Additionally, session affinity (often maintained using cookies) can influence ho
 ## Usage
 Usage
 
-    Access the Tool:
-        Navigate to /ScaleOut/MultiInstances to see the page with cookies retained.
-        Navigate to /ScaleOut/MultiInstancesNoCookies to see the page where cookies are cleared on each request.
+* Access the Tool:
+  - Navigate to /ScaleOut/MultiInstances to see the page with cookies retained.
+  - Navigate to /ScaleOut/MultiInstancesNoCookies to see the page where cookies are cleared on each request.
 
-    Observing Scaling:
-        Each iframe on the page continuously reloads every 500 milliseconds.
-        As requests are made, observe the instance-specific information displayed, such as IP address, hostname, and unique instance identifiers.
-        Watch the background color changes to differentiate between different instances handling the requests.
+* Observing Scaling:
+  - Each iframe on the page continuously reloads every 500 milliseconds.
+  - As requests are made, observe the instance-specific information displayed, such as IP address, hostname, and unique instance identifiers.
+  - Watch the background color changes to differentiate between different instances handling the requests.
 
-    Analyzing Session Affinity:
-        Compare the behavior between the two pages (MultiInstances and MultiInstancesNoCookies).
-        When session affinity is enabled (cookies retained), requests from the same client are routed to the same instance.
-        When session affinity is disabled (cookies cleared), requests are balanced across multiple instances, showcasing the effect of load balancing.
+ * Analyzing Session Affinity:
+  - Compare the behavior between the two pages (MultiInstances and MultiInstancesNoCookies).
+  - When session affinity is enabled (cookies retained), requests from the same client are routed to the same instance.
+  - When session affinity is disabled (cookies cleared), requests are balanced across multiple instances, showcasing the effect of load balancing.
 
-    Page 2: Clears cookies on each request, allowing you to observe how load balancing is managed when no session affinity is maintained.
 
 
