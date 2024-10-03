@@ -2,7 +2,15 @@
 
 ## Overview
 
-The ScaleOut Tool is designed to test your application's scale-out capabilities by invoking it from within four iframes on the same page. This helps assess how well your application handles multiple instances running simultaneously.
+The ScaleOut Tool is designed to test and visualize your application's ability to scale out and handle increased load by simulating traffic from multiple instances. It lets you see how your application responds when scaling out by making simultaneous requests using multiple iframes. Additionally, it provides insights into session affinity behavior by comparing how the application behaves with and without cookies.
+
 
 ## Purpose
-Many of the services in Azure can be scaled out to handle more traffic. But how do you know if they actually scaled out? This tool helps you visualize the scaling process. It also demonstrates the effect of session affinity by providing two different pages: one that retains cookies and one that clears cookies.
+Azure services, such as App Services, Kubernetes, and Container Apps, can be scaled out to distribute load across multiple instances. But how can you verify if your application is scaling out as expected? The ScaleOut Tool helps you visualize the scaling process by continuously invoking your application from multiple iframes, making it easy to observe load balancing and scaling in action.
+
+Additionally, session affinity (often maintained using cookies) can influence how the load is distributed. This tool includes two different pages to demonstrate session affinity:
+
+    Page 1: Retains cookies, simulating typical user behavior with session affinity in place.
+    Page 2: Clears cookies on each request, allowing you to observe how load balancing is managed when no session affinity is maintained.
+
+
