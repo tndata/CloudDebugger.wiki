@@ -10,6 +10,10 @@
 ## Validation requests
 
 
+## Sample test requests
+In the **\Features\WebHooks\TestRequests** folder, you can find various test requests you can run against this service.
+
+
 ## Failure simulations
 Each webhook endpoint can be forced to return errors on each request.
 
