@@ -26,6 +26,8 @@ Welcome to the CloudDebugger wiki!
 * [[EnvironmentVariables|Diagnostics]]
 * [[Errors|Errors]]
 * [[Network|Diagnostics]]
+* [[Scaleout|Scaleout]]
+
 
 ### Logging
 * [[Write a message to the log|Logging]]
