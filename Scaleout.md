@@ -24,8 +24,10 @@ Usage
   - Each iframe on the page continuously reloads every 500 milliseconds.
   - As requests are made, observe the instance-specific information displayed, such as IP address, hostname, and unique instance identifiers.
   - Watch the background color changes to differentiate between different instances handling the requests.
+  - Each iframe will have a different background color depending on the service instance that responds, making it easy to see if different instances are utilized or not.
 
- * Analyzing Session Affinity:
+
+* Analyzing Session Affinity:
   - Compare the behavior between the two pages (MultiInstances and MultiInstancesNoCookies).
   - When session affinity is enabled (cookies retained), requests from the same client are routed to the same instance.
   - When session affinity is disabled (cookies cleared), requests are balanced across multiple instances, showcasing the effect of load balancing.
