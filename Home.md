@@ -35,6 +35,7 @@ Welcome to the CloudDebugger wiki!
 
 ### Event and messaging
 * [[Event Grid|EventGrid]]
+* [[Webhooks|WebHooks]]
 
 
 ### Other
