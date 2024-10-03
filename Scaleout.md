@@ -1,8 +1,8 @@
-# Scaleout
+# Scale-Out
 
 ## Overview
 
-The ScaleOut Tool is designed to test and visualize your application's ability to scale out and handle increased load by simulating traffic from multiple instances. It lets you see how your application responds when scaling out by making simultaneous requests using multiple iframes. Additionally, it provides insights into session affinity behavior by comparing how the application behaves with and without cookies.
+The Scale-Out Tool is designed to test and visualize your application's ability to scale out and handle increased load by simulating traffic from multiple instances. It lets you see how your application responds when scaling out by making simultaneous requests using multiple iframes. Additionally, it provides insights into session affinity behavior by comparing how the application behaves with and without cookies.
 
 
 ## Purpose
