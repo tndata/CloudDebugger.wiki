@@ -41,16 +41,17 @@ Each webhook endpoint can be configured to simulate a failure response. When thi
 
 
 ## WebHooks overview page
-This tool will give you an overview of the four webhooks. 
+This tool provides a real-time visual display of events received by the four webhook endpoints. This page uses SignalR for real-time data updates, ensuring that as new events are received, they are immediately displayed in their respective sections on the page.
+
+The table is structured to represent each of the four webhooks separately:
+
+* Webhook 1
+* Webhook 2
+* Webhook 3
+* Webhook 4
 
 ![image](https://github.com/user-attachments/assets/719e6ac5-241b-4223-841a-c656aa07e7c5)
 
-Same output:
+Each webhook is represented by its own section on the page. Incoming events are categorized and displayed with their content, and the subject of each event is color-coded to provide visual differentiation.
 
 ![image](https://github.com/user-attachments/assets/ed9d4621-588b-4e1c-af4b-f91950ef500f)
-
-Different event subjects will have different colours 
-
-
-
-
