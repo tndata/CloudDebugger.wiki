@@ -22,11 +22,10 @@ All of these endpoints share the following characteristics:
 * Support for Cloud events and Event Grid schema validation.
 
 ## Validation requests
-The service can perform validation of incoming requests based on Cloud events and Event Grid schema. This validation is triggered automatically and results in the addition of an entry to the log indicating whether the validation was successful or not.
+Some services perform a validation step before sending data to our webhook to confirm that we own and control the webhook destination. During this process, our service responds to the initial validation request by sending a callback request back to the originating service, confirming the webhook. This confirmation process is logged, indicating whether the validation was successful or not, ensuring that the service correctly registers our webhook and continues to send data as expected.
 
 ## Sample test requests
 In the **\Features\WebHooks\TestRequests** folder, you can find various test requests you can run against this service.
-
 
 ## Failure simulations
 Each webhook endpoint can be configured to simulate a failure response. When this feature is enabled, the webhook will respond with an **HTTP 500 Internal Server Error** on every request.
