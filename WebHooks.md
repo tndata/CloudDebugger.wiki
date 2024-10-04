@@ -39,3 +39,15 @@ Each webhook endpoint can be configured to simulate a failure response. When thi
 ![image](https://github.com/user-attachments/assets/fbee3dda-309c-49fb-bc87-c3dcae98666c)
 
 
+
+## WebHooks overview page
+This tool will give you an overview of the four webhooks.
+
+
+
+
+
+
+
+
+
