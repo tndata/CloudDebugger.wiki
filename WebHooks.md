@@ -1,25 +1,36 @@
 # Webhooks
 
 ## Overview
+The tool provides multiple webhook endpoints, designed to accept incoming requests, process them, and optionally send callback responses. The tool also supports various validation mechanisms, such as Cloud events and Event Grid schema validation.
 
 ## Purpose
+The primary purpose of the webhook service is to receive HTTP POST and OPTIONS requests from external systems, log the requests, and optionally send back validation responses. The service can simulate errors to facilitate testing scenarios, making it ideal for validating integration workflows with external systems.
 
 ## Internals
+The service offers four main webhook endpoints:
 
+* /Hook1
+* /Hook2
+* /Hook3
+* /Hook4
+
+All of these endpoints share the following characteristics:
+
+* Accept HTTP POST and OPTIONS requests.
+* Log the incoming request details, including headers, body, and metadata.
+* Optionally send a callback request back to the caller for validation purposes.
+* Support for Cloud events and Event Grid schema validation.
 
 ## Validation requests
-
+The service can perform validation of incoming requests based on Cloud events and Event Grid schema. This validation is triggered automatically and results in the addition of an entry to the log indicating whether the validation was successful or not.
 
 ## Sample test requests
 In the **\Features\WebHooks\TestRequests** folder, you can find various test requests you can run against this service.
 
 
 ## Failure simulations
-Each webhook endpoint can be forced to return errors on each request.
+Each webhook endpoint can be configured to simulate a failure response. When this feature is enabled, the webhook will respond with an **HTTP 500 Internal Server Error** on every request.
 
 ![image](https://github.com/user-attachments/assets/fbee3dda-309c-49fb-bc87-c3dcae98666c)
-
-
-When enabled, the webhook endpoint will return a "**HTTP/1.1 500 Internal Server Error**" on each request.
 
 
