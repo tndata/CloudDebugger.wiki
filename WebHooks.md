@@ -3,6 +3,9 @@
 ## Overview
 The tool provides multiple webhook endpoints, designed to accept incoming requests, process them, and optionally send callback responses. The tool also supports various validation mechanisms, such as Cloud events and Event Grid schema validation.
 
+![image](https://github.com/user-attachments/assets/9cb5ae0f-f5fc-45d8-9ac2-cb616d7eb89e)
+
+
 ## Purpose
 The primary purpose of the webhook service is to receive HTTP POST and OPTIONS requests from external systems, log the requests, and optionally send back validation responses. The service can simulate errors to facilitate testing scenarios, making it ideal for validating integration workflows with external systems.
 
@@ -23,6 +26,9 @@ All of these endpoints share the following characteristics:
 
 ## Validation requests
 Some services perform a validation step before sending data to our webhook to confirm that we own and control the webhook destination. During this process, our service responds to the initial validation request by sending a callback request back to the originating service, confirming the webhook. This confirmation process is logged, indicating whether the validation was successful or not, ensuring that the service correctly registers our webhook and continues to send data as expected.
+
+![image](https://github.com/user-attachments/assets/72a10d2d-f1d8-40f5-bdea-9ca4ae19e024)
+
 
 ## Sample test requests
 In the **\Features\WebHooks\TestRequests** folder, you can find various test requests you can run against this service.
