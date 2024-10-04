@@ -28,9 +28,16 @@ Do the following steps to create a new Event Hub.
 2. Click on the Create button.
 
 Next, we must locate the connection string to our newly created Event Hub.
-1. Navigate to the Event Hub
+1. Navigate to the Event Hub you just created (not the Event Hub Namespace)
 2. Navigate to Settings -> Shared access policies
-3. Click on the RootManageSharedAccessKey and copy one of the connection strings to a text file. you need 
+3. You should see that no policies have been set up yet. If you see RootManageSharedAccessKey, then you are in the namespace and not the Event hub).
+4. click on the Add button and create a policy that allows Send and Listen. 
+
+![image](https://github.com/user-attachments/assets/c1913118-6571-4f4b-99bd-cb777af0d393)
+
+5. Click on the policy and copy one of the connection strings.
+
+
 
 
 
