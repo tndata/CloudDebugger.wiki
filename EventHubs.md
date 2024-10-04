@@ -1,43 +1,59 @@
 # Event Hub 
 
 ## Overview
-This tool consists of two tools: one tool to send events to an Azure Event Hub and one tool to consume events from an Event Hub.
+The Event Hub toolset consists of two main utilities:
+
+1. **Event Sender**: A tool to send events to an Azure Event Hub.
+2. **Event Consumer**: A tool to consume and monitor events from an Event Hub.
+
+These tools facilitate testing, monitoring, and debugging event-driven systems using Azure Event Hubs.
 
 
+## Setting Up the Event Hub
 
-## Setting up the Event Hub
-Do the following steps to set up a sample Event Hub for testing purposes:
-1. Open the Azure Portal and search for Event Hubs
+Follow these steps to set up a sample Event Hub for testing purposes:
+
+### Step 1: Create an Event Hub Namespace
+1. Open the [Azure Portal](https://portal.azure.com) and search for **Event Hubs**.
 2. Create a new Event Hub Namespace:
-  - Give it a unique name
-  - choose the basic pricing tier
-  - Throughput Units: 1
-3. Click on the create button to create it
-4. Navigate to your newly created Event Hub
+   - Give it a unique name.
+   - Choose the **Basic** pricing tier.
+   - Set **Throughput Units** to 1.
+3. Click the **Create** button to finalize the creation.
+4. Navigate to your newly created Event Hub Namespace.
 
-Having an Event Hub Namespace alone will not be useful. We need to fill it with one or more Event Hubs.
+Having an Event Hub Namespace alone will not be sufficient. We need to create one or more Event Hubs within this namespace.
+
 
 ![image](https://github.com/user-attachments/assets/6c45940d-df46-4bb6-8de6-f828b0387ed4)
 
-Do the following steps to create a new Event Hub.
-1. click on the Create new Event Hub
-  - Name: MyFirstEventHub
-  - Partition count: 2
-  - Cleanup policy: Delete, retention, 1 hour.
-  - Capture: Turn off 
-2. Click on the Create button.
+### Step 2: Create an Event Hub
+1. Click on **+ Event Hub** within your Event Hub Namespace.
+   - **Name**: `MyFirstEventHub`
+   - **Partition count**: 2
+   - **Cleanup policy**: Set to `Delete`, and set the **Retention** period to 1 hour.
+   - **Capture**: Turn off.
+2. Click on the **Create** button.
 
-Next, we must locate the connection string to our newly created Event Hub.
-1. Navigate to the Event Hub you just created (not the Event Hub Namespace)
-2. Navigate to Settings -> Shared access policies
-3. You should see that no policies have been set up yet. If you see RootManageSharedAccessKey, then you are in the namespace and not the Event hub).
-4. click on the Add button and create a policy that allows Send and Listen. 
+### Step 3: Retrieve the Connection String
+Next, we must locate the connection string for the newly created Event Hub:
+
+1. Navigate to the Event Hub you just created (not the Event Hub Namespace).
+2. Go to **Settings** -> **Shared access policies**.
+3. If no policies are set up yet, create one:
+   - Click the **Add** button.
+   - Name the policy (e.g., `EventHubPolicy`).
+   - Set the policy permissions to **Send** and **Listen**.
+4. Click on the created policy and copy one of the connection strings.
 
 ![image](https://github.com/user-attachments/assets/c1913118-6571-4f4b-99bd-cb777af0d393)
 
 5. Click on the policy and copy one of the connection strings.
 
 
+### Additional Notes
+- Make sure to copy the connection string from the **Event Hub** level, not from the namespace level.
+- The **Send** and **Listen** permissions are essential for the Event Sender and Event Consumer tools to interact with the Event Hub.
 
 
 
