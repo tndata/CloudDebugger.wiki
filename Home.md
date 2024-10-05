@@ -1,6 +1,13 @@
-Welcome to the CloudDebugger wiki!
+# Cloud Debugger documentation
 
 
+## Deployment
+* [[Deployment guide|Deployment]]
+
+
+
+## Features
+These are the tools included in the Cloud Debugger.
 
 ### HTTP tools
 * [[Current Request viewer|CurrentRequestViewer]]
