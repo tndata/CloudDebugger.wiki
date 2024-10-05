@@ -12,14 +12,16 @@ The Cloud Debugger is an ASP.NET Core 8-based application designed for deploymen
 - **Azure Container Instances**
 - **Azure Container Apps**
 
+![image](https://github.com/user-attachments/assets/71c46522-21a2-4c51-a5f4-323f1d790a43)
+
+
+
 ## Requirements
 
 Before deploying the Cloud Debugger, ensure that the following prerequisites are met:
 
 - **Docker**: Docker must be running locally to build container images.
 - **Azure Login**: You must be logged into Azure using PowerShell. Use the command `Connect-AzAccount` to authenticate.
-
-
 
 ## Deployment Scripts
 
