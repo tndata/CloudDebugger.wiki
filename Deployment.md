@@ -87,6 +87,11 @@ The following scripts facilitate building and deploying the Cloud Debugger to di
    If you need to delete all resources, run the `DeleteAllResources.ps1` script.
  
 
+## Running Locally
+The Cloud Debugger is also highly useful when run locally, directly from your development environment such as Visual Studio 2022. You can explore and utilize many of its tools without deploying to Azure, making it a valuable asset for testing and debugging in a local environment. 
+
+Simply run the application in Visual Studio, and you’ll have access to a wide range of features such as request logging, identity tools, Blob Storage, Event Hub and diagnostics. 
+
 ## Troubleshooting
 
 If you encounter issues during deployment, verify that:
