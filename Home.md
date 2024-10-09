@@ -15,8 +15,9 @@ These are the tools included in the Cloud Debugger.
 * [[REST API|RESTAPI]]
 * [[Calling external APIs|CallingAPIs]]
 
-### Compute tools
-* [[App Services|AppServices]]
+### App Services
+* [[File System|AppServices]]
+* [[Local Cache|AppServices]]
 
 ### Storage tools
 * [[BlobStorage|BlobStorage]]
