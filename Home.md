@@ -20,7 +20,8 @@ These are the tools included in the Cloud Debugger.
 * [[Local Cache|AppServices]]
 
 ### Storage tools
-* [[BlobStorage|BlobStorage]]
+* [[Blob Storage|BlobStorage]]
+* [[File System|FileSystem]]
 * [[Redis Explorer|RedisExplorer]]
 
 ### Identity
