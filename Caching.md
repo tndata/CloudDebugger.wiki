@@ -1,4 +1,4 @@
-# CloudDebugger - Caching and CDN Tool
+# Caching and CDN Tool
 
 ## Overview
 The Caching and CDN Tool provides various endpoints that demonstrate how to control caching behavior in your application. This tool is useful for testing caching mechanisms in services like Azure CDN, browser caching, or other caching layers. By using these endpoints, you can observe how different cache control headers influence the caching and retrieval of content.
