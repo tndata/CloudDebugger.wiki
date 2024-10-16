@@ -93,9 +93,65 @@ The tool alternates between sending two types of events: **EventHubOrderEvent** 
 These events are serialized as JSON and sent to the Event Hub with different partition keys to simulate diverse event traffic in a production scenario. Events with even numbers are sent as `EventHubOrderEvent`, while events with odd numbers are sent as `EventHubProductEvent`.
 
 
+## Consuming Events
 
+The **Event Consumer** tool allows you to monitor and consume events from an Azure Event Hub, making it easy to debug and analyze the events flowing through your system. The tool reads events from two partitions and displays event details, allowing you to see the exact event data along with metadata.
 
+### How to Consume Events
+Follow these steps to consume events from an Event Hub:
 
+1. Navigate to the **Event Hub -> Consume Events From Event Hub** page.
+2. Enter the **connection string** from the Event Hub, which you can retrieve through the Azure Portal (as shown in the setup steps).
+3. Specify the **consumer group**. By default, this will be set to `"$Default"`, which is the default consumer group for the Event Hub.
+4. Click the **Consume Events** button.
 
+### What Happens Next?
+
+Once you submit the form, the tool connects to the Event Hub using the provided connection string and consumer group, and begins consuming events. The tool will display the following event details:
+
+- **ContentType**: The type of content within the event.
+- **CorrelationId**: A unique identifier used for tracking the flow of events across systems.
+- **EnqueuedTime**: The time the event was enqueued in the Event Hub (in ISO 8601 format).
+- **MessageId**: A unique identifier for the message.
+- **PartitionKey**: The key that determines the partition where the event is stored.
+- **SequenceNumber**: The unique number identifying the sequence of the event within the partition.
+- **Offset**: The position of the event in the partition.
+
+Events from different partitions are displayed in separate columns for easy comparison. Each event's body and metadata are presented for a detailed view of what was processed.
+
+### Example Output
+
+Here is a sample output of the **Event Consumer** tool:
+
+#### Partition 0:
+```text
+Offset: 12345
+PartitionId: 0
+
+Event Details:
+ContentType: application/json
+CorrelationId: abc123
+EnqueuedTime: 2024-10-10T14:35:22.000Z
+MessageId: msg-1001
+PartitionKey: order
+SequenceNumber: 1001
+
+Body: {"OrderId": 1001, "CustomerName": "Customer 1001"}
+
+#### Partition 1:
+Offset: 67890
+PartitionId: 1
+
+Event Details:
+ContentType: application/json
+CorrelationId: def456
+EnqueuedTime: 2024-10-10T14:35:24.000Z
+MessageId: msg-1002
+PartitionKey: product
+SequenceNumber: 1002
+
+Body: {"ProductId": 1002, "ProductName": "Product 1002"}
+
+This sample output shows events consumed from two partitions (Partition 0 and Partition 1), with each partition displaying its respective events and metadata.This tool shows the two first partitions.
 
 
