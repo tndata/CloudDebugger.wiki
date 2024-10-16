@@ -50,5 +50,6 @@ These are the tools included in the Cloud Debugger.
 
 ### Other
 * [[Caching and CDN|Caching]]
+* [[Health endpoint|Health]]
 
 
