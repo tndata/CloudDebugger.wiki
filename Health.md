@@ -9,6 +9,9 @@ This tool exposes two types of health endpoints that you can control from within
 
 In some Azure services, the **/health** and **/healthz** endpoints can be monitored by the application host service (like App Services, Container Instances...).
 
+> **Note**: Additional health configuration might be required depending on how you are hosting this application to ensure the health checks integrate properly with your environment's monitoring tools.
+
+
 ### What is the difference between /health and /healthz?
 - **/healthz**: The `/healthz` endpoint originated from Google's internal practices and was adopted by Kubernetes. The "z" at the end was used to differentiate internal health checks from those intended for external use. This convention helps avoid conflicts with any user-defined `/health` endpoints that applications may expose.
 - **/health**: This is a more general and commonly used endpoint for health checks in web applications and services. It follows standard RESTful practices and is intuitive for both developers and system administrators.
