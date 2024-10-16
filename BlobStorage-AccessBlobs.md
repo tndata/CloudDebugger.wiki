@@ -1,4 +1,4 @@
-### Access blobs in Blob Storage 
+# Access blobs in Blob Storage 
 This tool allows you to read and write blobs in an Azure Storage Account. It supports various authentication methods such as connection strings, SAS tokens, managed identity, and access keys, making it versatile for different scenarios in Azure Blob Storage management.
 
 ### Purpose
