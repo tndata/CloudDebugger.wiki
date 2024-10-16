@@ -57,6 +57,13 @@ Next, we must locate the connection string for the newly created Event Hub:
 
 
 
+## Sending events to the Event Hub
+Do the following to send events to your Event hub
+1. Navigate to the **Event Hub -> Send Events to Event Hub **tool and then enter the **connection string** you copied earlier.
+2. Enter the start number for the events to send
+3. Enter the number of events to send
+4. Press the Send Events Button.
+
 
 
 
