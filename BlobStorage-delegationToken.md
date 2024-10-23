@@ -34,6 +34,7 @@ This tool demonstrates how to generate a **User Delegation SAS (Shared Access Si
 
 
 ### Resources
+* [User Delegation SAS Tokens In Azure Explained](https://nestenius.se/azure/user-delegation-sas-tokens-in-azure-explained/)
 * [Create an account SAS with .NET](https://learn.microsoft.com/en-us/azure/storage/common/storage-account-sas-create-dotnet)
 * [Create a user delegation SAS for a container or blob with .NET](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blob-user-delegation-sas-create-dotnet)
 * [Announcing user delegation SAS tokens preview for Azure Storage Blobs](https://azure.microsoft.com/fr-fr/blog/announcing-user-delegation-sas-tokens-preview-for-azure-storage-blobs/)
