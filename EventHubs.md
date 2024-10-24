@@ -10,7 +10,7 @@ These tools facilitate testing, monitoring, and debugging event-driven systems u
 
 ## Setting Up the Event Hub
 
-First we need to create an Event Hub Namespace. An Event Hub Namespace is a logical container for one or more Event Hubs.
+First, we need to create an Event Hub Namespace. An Event Hub Namespace is a logical container for one or more Event Hubs.
 Follow these steps to configure an Event Hub for testing purposes:
 
 ### Step 1: Create an Event Hub Namespace
@@ -102,19 +102,19 @@ Follow these steps to consume events from an Event Hub:
 
 1. Navigate to the **Event Hub -> Consume Events From Event Hub** page.
 2. Enter the **connection string** from the Event Hub, which you can retrieve through the Azure Portal (as shown in the setup steps).
-3. Specify the **consumer group**. By default, this will be set to `"$Default"`, which is the default consumer group for the Event Hub.
+3. Specify the **consumer group**. By default, this will be set to `"$Default"`, which is the Event Hub's default consumer group.
 4. Click the **Consume Events** button.
 
 ### What Happens Next?
 
-Once you submit the form, the tool connects to the Event Hub using the provided connection string and consumer group, and begins consuming events. The tool will display the following event details:
+Once you submit the form, the tool connects to the Event Hub using the provided connection string and consumer group and begins consuming events. The tool will display the following event details:
 
 - **ContentType**: The type of content within the event.
 - **CorrelationId**: A unique identifier used for tracking the flow of events across systems.
 - **EnqueuedTime**: The time the event was enqueued in the Event Hub (in ISO 8601 format).
 - **MessageId**: A unique identifier for the message.
 - **PartitionKey**: The key that determines the partition where the event is stored.
-- **SequenceNumber**: The unique number identifying the sequence of the event within the partition.
+- **SequenceNumber**: The unique number identifying the event sequence within the partition.
 - **Offset**: The position of the event in the partition.
 
 Events from different partitions are displayed in separate columns for easy comparison. Each event's body and metadata are presented for a detailed view of what was processed.
@@ -152,6 +152,6 @@ SequenceNumber: 1002
 
 Body: {"ProductId": 1002, "ProductName": "Product 1002"}
 
-This sample output shows events consumed from two partitions (Partition 0 and Partition 1), with each partition displaying its respective events and metadata.This tool shows the two first partitions.
+This sample output shows events consumed from two partitions (Partition 0 and Partition 1), with each partition displaying its respective events and metadata. This tool shows the two first partitions.
 
 
