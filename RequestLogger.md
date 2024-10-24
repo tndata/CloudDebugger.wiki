@@ -1,7 +1,7 @@
 # HTTP(s) Request Logger
 
 ## Overview
-This tool lets you view all requests made to the Cloud Debugger application. It logs not only HTML page requests but also internal requests, authentication, health checks, and other types of requests. 
+This tool lets you view all requests made to the Cloud Debugger application. It logs not only HTML page requests but also internal requests, authentication, health checks, and other requests. 
 
 The tool captures and logs the headers and body of each request and response.
 
