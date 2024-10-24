@@ -3,7 +3,7 @@
 ## Overview
 The Event Grid Tool is designed to send custom events to an Azure Event Grid topic using either the **Cloud Event Schema** or the **Event Grid Schema**. This tool supports both **access key-based authentication** and **managed identity-based authentication** to connect to your Event Grid topic.
 
-The tool alternates between sending two types of events: `OrderEvent` and `ProductEvent`. It is useful for testing and validating Event Grid configurations and understanding how different event schemas work.
+The tool alternates between sending two types of events: `OrderEvent` and `ProductEvent`. It is helpful for testing and validating Event Grid configurations and understanding how different event schemas work.
 
 ## Key Features
 
@@ -17,7 +17,7 @@ The tool alternates between sending two types of events: `OrderEvent` and `Produ
 
 - **Testing Event Grid Configurations**: Validate your Event Grid topic setup by sending custom events.
 - **Schema Comparison**: Compare the behavior and structure of events sent using Cloud Event Schema and Event Grid Schema.
-- **Monitoring and Diagnostics**: Ensure that your events are reaching the Event Grid topic and observe the system’s behavior.
+- **Monitoring and Diagnostics**: Ensure your events reach the Event Grid topic and observe the system’s behavior.
 
 ### Creating an Event Grid Resource
 Follow these steps to create a simple Event Grid resource for testing purposes:
