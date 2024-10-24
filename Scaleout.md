@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Scale-Out Tool is designed to test and visualize your application's ability to scale out and handle increased load by simulating traffic from multiple instances. It lets you see how your application responds when scaling out by making simultaneous requests using multiple iframes. Additionally, it provides insights into session affinity behavior by comparing how the application behaves with and without cookies.
+The Scale-Out Tool tests and visualizes your application's ability to scale out and handle increased load by simulating traffic from multiple instances. It lets you see how your application responds when scaling out by making simultaneous requests using multiple iframes. Additionally, it provides insights into session affinity behavior by comparing how the application behaves with and without cookies.
 
 
 ## Purpose
@@ -24,7 +24,7 @@ Usage
   - Each iframe on the page continuously reloads every 500 milliseconds.
   - As requests are made, observe the instance-specific information displayed, such as IP address, hostname, and unique instance identifiers.
   - Watch the background color changes to differentiate between different instances handling the requests.
-  - Each iframe will have a different background color depending on the service instance that responds, making it easy to see if different instances are utilized or not.
+  Each iframe will have a different background color depending on the service instance that responds, making it easy to see whether different instances are utilized.
 
 
 * Analyzing Session Affinity:
