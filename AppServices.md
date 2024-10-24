@@ -3,16 +3,13 @@
 ## Overview
 This tool provides several utilities for managing and exploring Azure App Services.
 
-
-
-
 ### Show the file system
 This tool displays the contents of key directories within an Azure App Service, including:
 - **Home directory**
 - **Temp directory**
 - **Application directory**
 
-It is useful for exploring what is stored on the file system.
+It helps explore what is stored on the file system.
 
 ### Local cache
 This tool provides details about the App Services Local Cache feature and whether it is enabled. It also displays the contents of the following environment variables:
