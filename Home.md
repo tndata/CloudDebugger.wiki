@@ -53,3 +53,9 @@ These are the tools included in the Cloud Debugger.
 * [[Health endpoint|Health]]
 
 
+## Presentations
+* [Slides from my Cloud Debugger presentations](https://github.com/tndata/CloudDebugger/blob/main/Presentations/CloudDebugger%20-%20Presentation.pdf). This slide deck contains example slides for most of the tools.
+
+## Videos
+* [Introducing the Cloud Debugger and DefaultAzureCredentials deep dive](https://www.youtube.com/watch?v=XgtcmfZwDn4&t=40s). In this video I present the Cloud Debugger tool.
+
