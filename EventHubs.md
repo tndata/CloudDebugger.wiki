@@ -10,7 +10,7 @@ These tools facilitate testing, monitoring, and debugging event-driven systems u
 
 ## Setting Up the Event Hub
 
-First, we need to create an Event Hub Namespace. An Event Hub Namespace is a logical container for one or more Event Hubs.
+First, we need to create an Event Hub Namespace, which is a logical container for one or more Event Hubs.
 Follow these steps to configure an Event Hub for testing purposes:
 
 ### Step 1: Create an Event Hub Namespace
@@ -50,7 +50,7 @@ Next, we must locate the connection string for the newly created Event Hub:
 
 
 ### Additional Notes
-- Make sure to copy the connection string from the **Event Hub** level, not from the namespace level.
+- Make sure to copy the connection string from the **Event Hub** level, not the namespace level.
 - The **Send** and **Listen** permissions are essential for the Event Sender and Event Consumer tools to interact with the Event Hub.
 
 ## Sending Events to the Event Hub
@@ -95,7 +95,7 @@ These events are serialized as JSON and sent to the Event Hub with different par
 
 ## Consuming Events
 
-The **Event Consumer** tool allows you to monitor and consume events from an Azure Event Hub, making it easy to debug and analyze the events flowing through your system. The tool reads events from two partitions and displays event details, allowing you to see the exact event data along with metadata.
+The **Event Consumer** tool allows you to monitor and consume events from an Azure Event Hub, making it easy to debug and analyze the events flowing through your system. The tool reads events from two partitions and displays event details, allowing you to see the exact event data along with its metadata.
 
 ### How to Consume Events
 Follow these steps to consume events from an Event Hub:
