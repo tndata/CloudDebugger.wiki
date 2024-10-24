@@ -12,7 +12,7 @@ This tool displays the contents of key directories within an Azure App Service, 
 It helps explore what is stored on the file system.
 
 ### Local cache
-This tool provides details about the App Services Local Cache feature and whether it is enabled. It also displays the contents of the following environment variables:
+This tool shows the App Services Local Cache feature and whether it is enabled. It also displays the contents of the following environment variables:
 - `WEBSITE_LOCALCACHE_ENABLED`
 - `WEBSITE_LOCALCACHE_READY`
 - `WEBSITE_LOCAL_CACHE_OPTION`
@@ -27,7 +27,7 @@ Set the environment variable **WEBSITE_LOCAL_CACHE_OPTION=Always** to enable the
 This feature is only available for Windows-based, non-container-based apps.
 
 #### More information
-For more details on the local cache, refer to the [Azure App Services Local Cache Overview](https://learn.microsoft.com/en-us/azure/app-service/overview-local-cache). You can use [App Cache](https://github.com/Azure-App-Service/KuduLite/wiki/App-Cache) instead for Linux-based App Services.
+For more details on the local cache, refer to the [Azure App Services Local Cache Overview](https://learn.microsoft.com/en-us/azure/app-service/overview-local-cache). For Linux-based app services, you can use [App Cache](https://github.com/Azure-App-Service/KuduLite/wiki/App-Cache) instead.
 
 
 
