@@ -1,7 +1,7 @@
 # Redis Explorer
 
 ## Overview
-Redis Explorer is a tool that enables you to read and write keys in an **Azure Cache for Redis** instance. It supports two authentication methods: **Managed Identity** and **Access Keys**.
+Redis Explorer is a tool for reading and writing keys in an Azure Cache for Redis instance. It supports two authentication methods: Managed Identity and Access Keys.
 
 ## Using Access Key Authentication
 
@@ -31,12 +31,12 @@ Redis Explorer is a tool that enables you to read and write keys in an **Azure C
 ### Steps:
 
 1. **Create an Azure Cache for Redis Instance**:
-   - Select the **Basic Cache SKU** and the smallest cache size for cost efficiency.
+   - For cost efficiency, select the **Basic Cache SKU** and the smallest cache size.
    - In the **Advanced** section, enable **Microsoft Entra Authentication**.
 
 2. **Assign Managed Identity**:
    - Navigate to **Settings -> Authentication** in your Redis instance.
-   - Assign the appropriate user, managed identity, or service principal that will connect to the Redis cache. Ensure this identity matches the one used by the Cloud Debugger.
+   Assign the appropriate user, managed identity, or service principal to connect to the Redis cache. Ensure this identity matches the one used by the Cloud Debugger.
    - Save the changes. The selected identity will appear under **Redis Users with Data Owner Access Policy**.
 
 3. **Retrieve the Hostname**:
@@ -51,4 +51,4 @@ Redis Explorer is a tool that enables you to read and write keys in an **Azure C
    - Click **Add key to Redis** and repeat for multiple entries.
 
 6. **Verify Key Expiration**:
-   - Refresh the page to observe the countdown of the expiration time. Keys will be removed once their time is up.
+   - Refresh the page to observe the expiration time countdown. Keys will be removed once their time is up.
