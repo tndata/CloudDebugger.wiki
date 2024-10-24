@@ -20,12 +20,12 @@ The Cloud Debugger is an ASP.NET Core 8-based application designed for deploymen
 
 Before deploying the Cloud Debugger, ensure that the following prerequisites are met:
 
-- **Docker**: Docker must be running locally to build container images.
+- **Docker**: Docker must be up and running to build the container images.
 - **Azure Login**: You must be logged into Azure using PowerShell. Use the command `Connect-AzAccount` to authenticate.
 
 ## Deployment Scripts
 
-The **AzureDeploymentScripts** folder contains PowerShell scripts for deploying the Cloud Debugger to various Azure services. These scripts are designed to automate the deployment process, eliminating the need for manual configuration in Azure.
+The **AzureDeploymentScripts** folder contains PowerShell scripts for deploying the Cloud Debugger to various Azure services. These scripts automate the deployment process, eliminating the need for manual configuration in Azure.
 
 ### Deployment Script Descriptions
 
@@ -84,13 +84,13 @@ The following scripts facilitate building and deploying the Cloud Debugger to di
    Run `GetUrlToAllDeployments.ps1` to get a list of URLs for all deployments.
 
 5. **Delete All Resources**:  
-   If you need to delete all resources, run the `DeleteAllResources.ps1` script.
+   The `DeleteAllResources.ps1` script will delete all the created resources, a good way to clean up Azure after using the tool.
  
 
 ## Running Locally
 The Cloud Debugger is also highly useful when run locally, directly from your development environment such as Visual Studio 2022. You can explore and utilize many of its tools without deploying to Azure, making it a valuable asset for testing and debugging in a local environment. 
 
-Simply run the application in Visual Studio, and you’ll have access to a wide range of features such as request logging, identity tools, Blob Storage, Event Hub and diagnostics. 
+Simply run the application in Visual Studio, and you’ll have access to a wide range of features such as request logging, identity tools, Blob Storage, Event Hub, and diagnostics. 
 
 ## Troubleshooting
 
@@ -98,7 +98,7 @@ If you encounter issues during deployment, verify that:
 
 - You are logged into Azure using the correct account.
 - Docker is running and accessible.
-- If Docker is in Suspended mode, then the Container build might fail.
+- If Docker is in Suspended mode, the Container build might fail.
 - All environment variables in `_Settings.ps1` are correctly configured.
 
 
