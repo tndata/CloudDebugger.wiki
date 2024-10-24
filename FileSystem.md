@@ -1,7 +1,7 @@
 # File System Explorer
 
 ## Overview 
-The File System Explorer is a versatile tool designed to interact with the local file system, allowing users to perform essential file operations such as reading, writing, and listing files and directories. It is specifically optimized to work seamlessly in both Azure App Services and container-based applications, making it suitable for a wide range of cloud-hosted or on-premises environments. With an easy-to-use interface, the tool is ideal for developers or administrators needing to manage or debug files and directories within an application.
+The File System Explorer is a versatile tool designed to interact with the local file system. It allows users to perform essential file operations such as reading, writing, and listing files and directories. It is optimized to work seamlessly in Azure App Services and container-based applications, making it suitable for a wide range of cloud-hosted or on-premises environments. With an easy-to-use interface, the tool is ideal for developers or administrators needing to manage or debug files and directories within an application.
 
 ## Purpose
 The File System Explorer enables users to:
@@ -14,4 +14,4 @@ The tool is handy for troubleshooting and testing scenarios where users may need
 file system in an environment hosted in the cloud (Azure).
 
 ## Warning
-When using the File System Explorer in a production environment, ensure that operations like file creation, modification, or deletion are carefully monitored. Unauthorized access to critical file paths could lead to unintended data loss or system instability. This tool should primarily be used in controlled, test, or development environments unless otherwise secured.
+When using the File System Explorer in a production environment, ensure that operations like file creation, modification, or deletion are carefully monitored. Unauthorized access to critical file paths could lead to unintended data loss or system instability. Unless otherwise secured, this tool should primarily be used in test or development environments.
