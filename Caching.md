@@ -1,16 +1,16 @@
 # Caching and CDN Tool
 
 ## Overview
-The Caching and CDN Tool provides various endpoints that demonstrate how to control caching behavior in your application. This tool is useful for testing caching mechanisms in services like Azure CDN, browser caching, or other caching layers. By using these endpoints, you can observe how different cache control headers influence the caching and retrieval of content.
+The Caching and CDN Tool provides various endpoints demonstrating how to control your application's caching behavior. This tool tests caching mechanisms in services like Azure CDN, browser caching, or other caching layers. Using these endpoints, you can observe how different cache control headers influence the caching and retrieval of content.
 
 ## Purpose
-The purpose of this tool is to illustrate how to configure caching headers in HTTP responses and how these configurations impact the caching behavior in CDNs and web browsers. It helps developers understand caching policies, optimize application performance, and troubleshoot caching issues in different environments.
+This tool illustrates how to configure caching headers in HTTP responses and how these configurations impact the caching behavior in CDNs and web browsers. It helps developers understand caching policies, optimize application performance, and troubleshoot caching issues in different environments.
 
 ## Key Features
 
-- **No Cache Control**: Sends a response without any cache control headers, demonstrating the default behavior.
+- **No Cache Control**: Sends a response without cache control headers, demonstrating the default behavior.
 - **Public Cache Control**: Configures a `Cache-Control` header with a `max-age` value, allowing the response to be cached for a specified duration.
-- **Private Cache Control**: Configures `Cache-Control` and related headers to prevent caching of the response, making it suitable for private or sensitive data.
+- **Private Cache Control**: Configures `Cache-Control` and related headers to prevent the response from caching, making it suitable for private or sensitive data.
 
 ## How It Works
 
@@ -29,20 +29,20 @@ The purpose of this tool is to illustrate how to configure caching headers in HT
      - `Cache-Control`: `no-store, no-cache, max-age=0, must-revalidate, proxy-revalidate, private`
      - `Pragma`: `no-cache`
      - `Expires`: `0`
-   - This endpoint demonstrates how to ensure that a response is not cached by the browser or any intermediary proxies.
+   - This endpoint demonstrates how to ensure the browser or any intermediary proxies do not cache a response.
 
 ## Use Cases
 
 - **Testing CDN Behavior**: Verify how different CDN services respect and handle the `Cache-Control` headers in HTTP responses.
 - **Browser Caching**: Observe how browsers cache responses and what happens when cache headers are changed.
-- **Performance Optimization**: Determine which cache control settings are optimal for different types of data (e.g., static content vs. dynamic content).
+- **Performance Optimization**: Determine which cache control settings are optimal for different data types (e.g., static vs. dynamic content).
 
 ## Using the Tool with Azure CDN
 
 ### Creating an Azure CDN Resource
 
 1. Open the [Azure Portal](https://portal.azure.com) and search for **"Front Door and CDN profiles"**.
-2. Click on the **"Create Front Door and CDN profile"** button.
+2. Click the **"Create Front Door and CDN profile"** button.
 3. On the **Compare offerings** page, select **"Explore other offerings"**, and then choose **"Azure CDN Standard from Microsoft (classic)"**. Click **Continue**.
 4. On the **CDN Details** page, enter the following information:
    - **Name**: `MyFirstCDN`
@@ -82,11 +82,11 @@ Let's configure the CDN to be placed in front of a Cloud Debugger deployment.
      The CDN will cache the request for 5 seconds, as specified in the `Cache-Control` header. You should see the time remain constant for 5 seconds before updating.
 
    - Click on **"Get time (private, do not cache)"**.  
-     This time, the CDN should not cache the response at all, and each request to this endpoint will show the current time, as expected.
+     This time, the CDN should not cache the response, and each request to this endpoint will show the current time, as expected.
 
 ### Summary
 
-By configuring Azure CDN with the Cloud Debugger, you can test and observe how different cache control headers affect content delivery and caching behavior. This setup is useful for optimizing performance, validating caching rules, and understanding the impact of caching on your application's data.
+Configuring Azure CDN with the Cloud Debugger allows you to test and observe how different cache control headers affect content delivery and caching behavior. This setup is useful for optimizing performance, validating caching rules, and understanding the impact of caching on your application's data.
 
 
 
