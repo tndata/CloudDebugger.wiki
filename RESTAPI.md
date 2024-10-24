@@ -1,10 +1,10 @@
 # REST API
 
 ## Overview
-This tool provides a set of REST API endpoints designed specifically for testing purposes.
+This tool provides a set of REST API endpoints explicitly designed for testing.
 
 ## Purpose
-The aim is to offer a simple REST API that returns test data, which can be useful in a variety of testing scenarios.
+The aim is to offer a simple REST API that returns test data, which can be helpful in a variety of testing scenarios.
 
 ## Endpoints
 The available endpoints include:
