@@ -7,7 +7,7 @@ The tool provides multiple webhook endpoints designed to accept incoming request
 
 
 ## Purpose
-The primary purpose of the webhook service is to receive HTTP POST and OPTIONS requests from external systems, log the requests, and optionally send back validation responses. The service can simulate errors to facilitate testing scenarios, making it ideal for validating integration workflows with external systems.
+The primary purpose of the webhook service is to receive HTTP requests from external systems, log the requests, and optionally send back validation responses. The service can simulate errors to facilitate testing scenarios, making it ideal for validating integration workflows with external systems.
 
 ## Internals
 The service offers four main webhook endpoints:
@@ -19,7 +19,7 @@ The service offers four main webhook endpoints:
 
 All of these endpoints share the following characteristics:
 
-* Accept HTTP POST and OPTIONS requests.
+* Accept HTTP GET, POST, PUT, DELETE and OPTIONS requests.
 * Log the incoming request details, including headers, body, and metadata.
 * Optionally send a callback request back to the caller for validation purposes.
 * Support for Cloud events and Event Grid schema validation.
