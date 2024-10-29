@@ -1,8 +1,7 @@
 # Azure Queue Storage
 
 ## Overview
-
-Azure Queue Storage provides a reliable messaging solution for cloud-based applications. It is designed for storing large numbers of messages that can be accessed from anywhere via authenticated calls. This tools allows you to send and receive messages from a given queue.
+This tools allows you to send and receive messages from a given Azure Queue Storage queue.
 
 ## Setting Up Azure Queue Storage
 
@@ -30,24 +29,13 @@ To set up Azure Queue Storage for testing and development, follow these steps.
 
 ### Step 4: Accessing the Queue
 
-The tool supports three main methods for authenticating access to Azure Queue Storage:
+The tool supports two methods for authenticating access to Azure Queue Storage:
 
-- **Access Keys**: Directly use the primary or secondary access keys for the storage account.
-- **SAS Token**: Generate a Shared Access Signature (SAS) token with specific permissions.
-- **Managed Identity**: Authenticate using Azure Active Directory (AAD) with a managed identity assigned to the application or service.
-
-#### Retrieve Access Keys
-
-To connect to Azure Queue Storage using access keys:
-
-1. In the **Azure Portal**, navigate to your **Storage Account**.
-2. Under **Security + networking**, select **Access keys**.
-3. Copy the **Key1** or **Key2** connection string. This string includes both the account name and the access key.
-
-   > **Note**: Store access keys securely, as they provide full access to your storage account.
+- **SAS Token**: Using a a Shared Access Signature (SAS) token with specific permissions.
+- **Managed Identity**: Authenticate using a managed identity assigned.
 
 
-#### Generate a SAS Token for Queue Access
+#### Using a SAS Token for Queue Access
 To create a SAS token with limited permissions for secure access:
 
 1. In the **Azure Portal**, navigate to your **Storage Account**.
@@ -58,11 +46,9 @@ To create a SAS token with limited permissions for secure access:
    - **Allowed Permissions**: Select **Read**, **Add**, and **Process Messages**.
    - **Expiry**: Set an expiration date and time for the SAS token.
 4. Click **Generate SAS and connection string**.
-5. Copy either the **Connection String** or the **Queue Service SAS URL** from the generated results. Both of these contain the necessary information to connect to the queue securely:
-   - The **Connection String** is typically used in configuration files or applications that require a full connection string format.
-   - The **Queue Service SAS URL** is a pre-formatted URL that can be used directly to access the queue.
+5. Copy the **SAS Token** from the generated results.
 
-   > **Note**: Always store the SAS token and connection details securely, as they grant specific access rights to the queue.
+   > **Note**: Always store the SAS token securely, as they grant specific access rights to the queue.
 
 
 ## Resources
