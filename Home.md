@@ -45,6 +45,7 @@ These are the tools included in the Cloud Debugger.
 ### Event and messaging
 * [[Event Grid|EventGrid]]
 * [[Event Hubs|EventHubs]]
+* [[Queue Storage|QueueStorage]]
 * [[Webhooks|WebHooks]]
 
 
