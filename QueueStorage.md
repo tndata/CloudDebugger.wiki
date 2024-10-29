@@ -50,7 +50,18 @@ To create a SAS token with limited permissions for secure access:
 
    > **Note**: Always store the SAS token securely, as they grant specific access rights to the queue.
 
-#### Using a SAS Token for Queue Access
+#### Using managed identity
+1. Navigate to the queue
+2. Click on Access Control (IAM)
+3. Click on Add Roles assignments
+4. Select one of the the relevant roles and assign it to the Cloud Debugger identity.
+   - Storage Queue Data Contributor
+   - Storage Queue Data Message Processor
+   - Storage Queue Data Message Sender
+   - Storage Queue Data Reader
+
+
+
 ## Resources
 * [Getting Started with Azure Queue Service in .NET](https://github.com/Azure-Samples/storage-queue-dotnet-getting-started)
 * [Queue Storage REST API](https://learn.microsoft.com/en-us/rest/api/storageservices/queue-service-rest-api)
