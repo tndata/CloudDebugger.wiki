@@ -50,16 +50,19 @@ To create a SAS token with limited permissions for secure access:
 
    > **Note**: Always store the SAS token securely, as they grant specific access rights to the queue.
 
-#### Using managed identity
-1. Navigate to the queue
-2. Click on Access Control (IAM)
-3. Click on Add Roles assignments
-4. Select one of the the relevant roles and assign it to the Cloud Debugger identity.
-   - Storage Queue Data Contributor
-   - Storage Queue Data Message Processor
-   - Storage Queue Data Message Sender
-   - Storage Queue Data Reader
+#### Using Managed Identity
 
+To enable access to the queue using a managed identity, follow these steps:
+
+1. Navigate to your **Azure Queue** in the Azure Portal.
+2. Select **Access Control (IAM)** from the left-hand menu.
+3. Click **Add role assignment**.
+4. Choose an appropriate role for the Cloud Debugger managed identity:
+   - **Storage Queue Data Contributor**: Provides full access to manage queues and messages.
+   - **Storage Queue Data Message Processor**: Grants permissions to read and delete messages.
+   - **Storage Queue Data Message Sender**: Allows sending messages to the queue.
+   - **Storage Queue Data Reader**: Allows read-only access to messages in the queue.
+5. Assign the selected role to the **Cloud Debugger** managed identity to enable it to interact with the queue as specified.
 
 
 ## Resources
