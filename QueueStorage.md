@@ -50,7 +50,7 @@ To create a SAS token with limited permissions for secure access:
 
    > **Note**: Always store the SAS token securely, as they grant specific access rights to the queue.
 
-
+#### Using a SAS Token for Queue Access
 ## Resources
 * [Getting Started with Azure Queue Service in .NET](https://github.com/Azure-Samples/storage-queue-dotnet-getting-started)
 * [Queue Storage REST API](https://learn.microsoft.com/en-us/rest/api/storageservices/queue-service-rest-api)
