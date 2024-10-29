@@ -5,6 +5,13 @@
 
 ## Create an Azure Queue Storage
 To get a minimal setup in pace, then do the following:
+1. Create a new Azure Storage account, 
+   - name it **clouddebuggerstorage**
+   - Primary service: **Azure Blob Storage**
+   - Performance: **Standard**
+   - Redundancy: **Locally-Redundant Storage (LRS)**
+
+
 
 
 
