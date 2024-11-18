@@ -3,7 +3,7 @@
 
 ## Overview
 
-The Cloud Debugger is an ASP.NET Core 8-based application designed for deployment across multiple Azure services. It offers flexibility and support for a variety of hosting options:
+The Cloud Debugger is an ASP.NET Core 9-based application designed for deployment across multiple Azure services. It offers flexibility and support for a variety of hosting options:
 
 - **Azure App Services**
   - Windows
