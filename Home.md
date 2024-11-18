@@ -3,6 +3,7 @@
 
 ## Deployment
 * [[Deployment guide|Deployment]]
+* [[What's New|WhatsNew]]
 
 
 
