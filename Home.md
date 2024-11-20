@@ -42,6 +42,7 @@ These are the tools included in the Cloud Debugger.
 ### Logging
 * [[Write a message to the log|Logging]]
 * [[Log Analytics Workspace|LogWorkspace]]
+* [[Write to standard output and error | WriteToStdOutErr]]
 
 ### Event and messaging
 * [[Event Grid|EventGrid]]
