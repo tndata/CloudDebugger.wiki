@@ -32,6 +32,7 @@ These are the tools included in the Cloud Debugger.
 * [[Token Explorer|TokenExplorer]]
 
 ### Diagnostics and system information
+* [[App Configuration|Configuration]]
 * [[Connection Strings|ConnectionStrings]]
 * [[EnvironmentVariables|Diagnostics]]
 * [[Errors|Errors]]
