@@ -1,6 +1,9 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
+21-November 2024
+* Added Connection Strings tool
+
 20-November 2024
 * Refactored the logging tools
 * Added a new logging tool to write to the standard output and standard error streams.
