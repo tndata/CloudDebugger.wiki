@@ -11,10 +11,10 @@
 These are the tools included in the Cloud Debugger.
 
 ### HTTP tools
-* [[Current Request viewer|CurrentRequestViewer]]
-* [[Request logger|RequestLogger]]
-* [[REST API|RESTAPI]]
 * [[Calling external APIs|CallingAPIs]]
+* [[Current Request viewer|CurrentRequestViewer]]
+* [[REST API|RESTAPI]]
+* [[Request logger|RequestLogger]]
 
 ### App Services
 * [[File System|AppServices]]
@@ -32,12 +32,11 @@ These are the tools included in the Cloud Debugger.
 * [[Token Explorer|TokenExplorer]]
 
 ### Diagnostics and system information
-* [[Runtime Details|Diagnostics]]
+* [[Connection Strings|ConnectionStrings]]
 * [[EnvironmentVariables|Diagnostics]]
 * [[Errors|Errors]]
 * [[Network|Diagnostics]]
-* [[Scaleout|Scaleout]]
-
+* [[Runtime Details|Diagnostics]]
 
 ### Logging
 * [[Write a message to the log|Logging]]
@@ -54,7 +53,7 @@ These are the tools included in the Cloud Debugger.
 ### Other
 * [[Caching and CDN|Caching]]
 * [[Health endpoint|Health]]
-
+* [[Scaleout|Scaleout]]
 
 ## Presentations
 * [Slides from my Cloud Debugger presentations](https://github.com/tndata/CloudDebugger/blob/main/Presentations/CloudDebugger%20-%20Presentation.pdf). This slide deck contains example slides for most of the tools.
