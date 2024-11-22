@@ -3,6 +3,7 @@ Stay updated with the latest changes, updates, and improvements in CloudDebugger
 
 21-November 2024
 * Added Connection Strings tool
+* Added Configuration tool
 
 20-November 2024
 * Refactored the logging tools
