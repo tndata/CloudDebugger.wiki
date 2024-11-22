@@ -12,4 +12,4 @@ Stay updated with the latest changes, updates, and improvements in CloudDebugger
 * Migrated the CloudDebugger and deployment scripts to use .NET 9.
 
 12-November 2024
-* Added tool to send and receive messages from Queue Storage.
+* Added tool to send and receive messages from Azure Queue Storage.
