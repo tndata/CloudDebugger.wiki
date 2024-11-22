@@ -27,7 +27,7 @@ To set up Azure Queue Storage for testing and development, follow these steps.
 1. In the Azure portal, go to your storage account and select the queue you just created.
 2. Copy the **URL** to the queue. This URL will be needed to connect your application to this queue.
 
-### Step 4: Accessing the Queue
+## Authentication
 
 The tool supports two methods for authenticating access to Azure Queue Storage:
 
@@ -35,7 +35,7 @@ The tool supports two methods for authenticating access to Azure Queue Storage:
 - **Managed Identity**: Authenticate using a managed identity assigned.
 
 
-#### Using a SAS Token for Queue Access
+### Using a SAS Token for Queue Access
 To create a SAS token with limited permissions for secure access:
 
 1. In the **Azure Portal**, navigate to your **Storage Account**.
@@ -50,7 +50,7 @@ To create a SAS token with limited permissions for secure access:
 
    > **Note**: Always store the SAS token securely, as they grant specific access rights to the queue.
 
-#### Using Managed Identity
+### Using Managed Identity
 
 To enable access to the queue using a managed identity, follow these steps:
 
