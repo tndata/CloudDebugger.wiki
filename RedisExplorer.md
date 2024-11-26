@@ -1,7 +1,7 @@
 # Redis Explorer
 
 ## Overview
-Redis Explorer is a tool for reading and writing keys in an Azure Cache for Redis instance. It supports two authentication methods: Managed Identity and Access Keys.
+Redis™ Explorer is a tool for reading and writing keys in an Azure Cache for Redis instance. It supports two authentication methods: Managed Identity and Access Keys.
 
 ## Using Access Key Authentication
 
@@ -52,3 +52,6 @@ Redis Explorer is a tool for reading and writing keys in an Azure Cache for Redi
 
 6. **Verify Key Expiration**:
    - Refresh the page to observe the expiration time countdown. Keys will be removed once their time is up.
+
+
+_*Redis is a trademark of Redis Labs_
