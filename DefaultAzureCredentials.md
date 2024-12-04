@@ -13,3 +13,8 @@ Gaining insights into how DefaultAzureCredentials works is challenging by defaul
 This tool may expose sensitive information such as authentication tokens, client secrets, or other internal credential data in the log output.
 
 Be cautious when using this tool in production environments or when sharing log files, as they may contain security-critical details. Logs must be properly secured and sanitized before being shared or stored in insecure locations. Ensure that logs are only accessible to trusted personnel and are not retained longer than necessary.
+
+
+## Resources:
+* [OpenID Connect for Developers](https://tn-data.se/openid-connect/)
+* [Access tokens in the Microsoft identity platform](https://learn.microsoft.com/en-us/entra/identity-platform/access-tokens)
