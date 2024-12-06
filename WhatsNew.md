@@ -1,6 +1,9 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
+5-December 2024
+* Added Blob Versioning tool
+
 21-November 2024
 * Added Connection Strings tool
 * Added Configuration tool
