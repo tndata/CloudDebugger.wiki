@@ -1,6 +1,9 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
+15-December 2024
+* Added HTTP(s) Request sending tool
+
 6-December 2024
 * Added Blob Access Tier tool
 
