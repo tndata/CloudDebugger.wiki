@@ -15,6 +15,8 @@ These are the tools included in the Cloud Debugger.
 * [[Current Request viewer|CurrentRequestViewer]]
 * [[REST API|RESTAPI]]
 * [[Request logger|RequestLogger]]
+* [[Request Sender|RequestSender]]
+
 
 ### App Services
 * [[File System|AppServices]]
