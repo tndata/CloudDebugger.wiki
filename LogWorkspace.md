@@ -1,22 +1,38 @@
-# Sent test data to Log Analytics Workspace
+# Send Test and Customer Data to Log Analytics Workspace
 
 ## Overview
-This tool sends 10 sample log statements to an Azure Log Analytics Workspace. The log message is customizable, and each statement is logged with a different severity level (Information, Warning, Error) for effective testing and exploring Log Analytics Workspace.
+
+This tool provides two functionalities for sending log data to an Azure Log Analytics Workspace:
+
+- **Send Test Data to Log Analytics Workspace**  
+- **Send Customer Data to Log Analytics Workspace**
+
+### Send Test Data to Log Analytics Workspace
+
+This feature sends 10 sample log entries to a Log Analytics Workspace. Each log entry includes a customizable message and a severity level (`Information`, `Warning`, or `Error`). It is ideal for testing and exploring the Log Analytics Workspace functionality.
+
+### Send Customer Data to Log Analytics Workspace
+
+This feature generates and sends 100 entries related to customer events, such as e-commerce transactions, to a Log Analytics Workspace. The dataset simulates realistic customer interactions, including purchase data, customer names, and transaction statuses. It is particularly useful for learning and practicing **Kusto Query Language (KQL)** by providing realistic, structured training data.
 
 ## Purpose
-When integrating applications with Azure Log Analytics, it is crucial to ensure that log data is correctly sent and captured in the Log Analytics Workspace. This tool allows you to:
 
-* Test the integration by sending sample log data.
-* Ensure that the log data reaches your workspace and is correctly ingested.
-* Check how the system handles log severities (Information, Warning, Error).
+These tools help you:
 
-Using this tool, you can quickly validate and troubleshoot your logging setup in Azure Log Analytics.
+- Test the integration by sending sample log data.
+- Ensure logs are captured and ingested correctly in the workspace.
+- Provide **realistic training data for learning KQL**, enabling structured queries against test and sample data.
 
+## Technical Summary
 
-## How It Works
+### Tool 1: Send Test Data
+- Sends 10 customizable log entries.
+- Each entry uses a unique severity level for testing purposes.
+- Ideal for validating initial workspace configurations.
 
-* **Log Messages**: The tool generates 10 sample log statements, each with a customizable message appended with a unique number (e.g., Log Message #1, Log Message #2, etc.).
-* **Severity Levels**: The log statements are randomly assigned one of three severities: Information, Warning, or Error. This lets you verify that logs at different severity levels are handled appropriately.
-* **Log Type and Workspace Details**: You can specify the log type and provide the workspace ID and workspace key for authentication. These details are stored in the session for easy reuse.
+### Tool 2: Send Customer Data
+- Sends 100 log entries simulating customer events, such as purchases.
+- Data includes fields like customer names, purchased products, quantities, and transaction statuses.
+- Allows for advanced KQL (Kusto Query Language) exploration and testing.
 
-The tool will send log data to your Log Analytics Workspace and display a message confirming the logs were successfully sent.
+Both tools use the **HTTP Data Collector API** to send data to Log Analytics Workspace.
