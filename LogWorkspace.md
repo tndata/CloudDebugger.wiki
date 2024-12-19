@@ -1,8 +1,7 @@
-# Azure Log Analytics Workspace Logging Tool
-
+# Sent test data to Log Analytics Workspace
 
 ## Overview
-Using the HTTP Data Collector API, this tool sends 10 sample log statements to an Azure Log Analytics Workspace. The log messages are customizable and are logged with different severities (Information, Warning, Error) for effective testing and diagnostics within your Azure environment.
+This tool sends 10 sample log statements to an Azure Log Analytics Workspace. The log message is customizable, and each statement is logged with a different severity level (Information, Warning, Error) for effective testing and exploring Log Analytics Workspace.
 
 ## Purpose
 When integrating applications with Azure Log Analytics, it is crucial to ensure that log data is correctly sent and captured in the Log Analytics Workspace. This tool allows you to:
