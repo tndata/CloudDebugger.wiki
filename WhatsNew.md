@@ -1,6 +1,9 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
+19-December 2024
+* Added Log Analytics Workspace Data Generator, a tool that generates realistic e-commerce log statements.
+
 15-December 2024
 * Added HTTP(s) Request sending tool
 
