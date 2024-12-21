@@ -1,6 +1,12 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
+21-December 2024
+* Added a set of new REST API endpoints:
+  * GET /api/customersSlow/{id} - Get a specific customer (1-100), ID=10 takes 1s, others 20ms.
+  * GET /api/cpu - Start consuming max CPU for 1 minute
+  * GET /api/memory - Start consuming as much memory as possible
+
 19-December 2024
 * Added Log Analytics Workspace Data Generator, a tool that generates realistic e-commerce log statements.
 
