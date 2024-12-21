@@ -41,10 +41,11 @@ These are the tools included in the Cloud Debugger.
 * [[Network|Diagnostics]]
 * [[Runtime Details|Diagnostics]]
 
-### Logging
+### Observability
 * [[Write a message to the log|Logging]]
 * [[Log Analytics Workspace|LogWorkspace]]
 * [[Write to standard output and error | WriteToStdOutErr]]
+* [[Load Testing | LoadTesting]]
 
 ### Event and messaging
 * [[Event Grid|EventGrid]]
