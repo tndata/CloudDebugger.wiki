@@ -16,7 +16,8 @@ The available endpoints include:
   Returns a specific customer (ID range: 1–100) in JSON format.
   
 - **GET /api/customersSlow/{id}**  
-  Returns a specific customer (ID range: 1–100) in JSON format. ID=10 takes 1s, all others 20ms.
+  Returns a specific customer (ID range: 1–100) in JSON format. However, customer with ID=10 takes 1 second to execute. 
+  All other takes a random time with a distribution centered around 50ms.
  
 - **GET /api/echo**  
   Returns the received request headers in JSON format.
