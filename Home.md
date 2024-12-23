@@ -46,6 +46,8 @@ These are the tools included in the Cloud Debugger.
 * [[Log Analytics Workspace|LogWorkspace]]
 * [[Write to standard output and error | WriteToStdOutErr]]
 * [[Load Testing | LoadTesting]]
+* [[OpenTelemetry | OpenTelemetry]]
+
 
 ### Event and messaging
 * [[Event Grid|EventGrid]]
