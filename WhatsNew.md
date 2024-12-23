@@ -1,6 +1,9 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
+22-Dcember 2024
+* Added Open Telemetry support
+
 21-December 2024
 * Added a set of new REST API endpoints:
   * GET /api/customersSlow/{id} - Get a specific customer (1-100), ID=10 takes 1s, others 20ms.
