@@ -13,6 +13,7 @@ These are the tools included in the Cloud Debugger.
 ### HTTP tools
 * [[Calling external APIs|CallingAPIs]]
 * [[Current Request viewer|CurrentRequestViewer]]
+* [[Load Testing | LoadTesting]]
 * [[REST API|RESTAPI]]
 * [[Request logger|RequestLogger]]
 * [[Request Sender|RequestSender]]
@@ -46,7 +47,6 @@ These are the tools included in the Cloud Debugger.
 * [[Write a message to the log|Logging]]
 * [[Log Analytics Workspace|LogWorkspace]]
 * [[Write to standard output and error | WriteToStdOutErr]]
-* [[Load Testing | LoadTesting]]
 * [[OpenTelemetry | OpenTelemetry]]
 
 
