@@ -40,6 +40,7 @@ These are the tools included in the Cloud Debugger.
 * [[Errors|Errors]]
 * [[Network|Diagnostics]]
 * [[Runtime Details|Diagnostics]]
+* [[Azure SDK Event log|AzureSDKEventLog]]
 
 ### Observability
 * [[Write a message to the log|Logging]]
