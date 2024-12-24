@@ -1,7 +1,10 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
-22-Dcember 2024
+24-December 2024
+* Added [[Azure SDK Event log|AzureSDKEventLog]].
+
+22-December 2024
 * Added Open Telemetry support
 
 21-December 2024
