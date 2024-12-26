@@ -1,6 +1,13 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
+26-December 2024
+* Major refactoring of the logging subsystem.
+* Replaced Serilog with OpenTelemetry 
+* Added more tools to demonstrate logging, tracing, and metrics.
+* Added support for Application Insights
+* Bug fixes
+
 24-December 2024
 * Added [[Azure SDK Event log|AzureSDKEventLog]].
 
