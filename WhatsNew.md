@@ -3,6 +3,7 @@ Stay updated with the latest changes, updates, and improvements in CloudDebugger
 
 27-December 2024
 * Added OTLP Exporter support (for Jaeger tracing) and refactored the OpenTelemetry tooling. 
+* Added Support for OpenTelemetry Prometheus metrics endpoint.
 
 26-December 2024
 * Major refactoring of the logging subsystem.
