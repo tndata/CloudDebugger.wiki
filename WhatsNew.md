@@ -1,6 +1,9 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
+27-December 2024
+* Added OTLP Exporter support (for Jaeger) and refactored the OpenTelemetry tooling. 
+
 26-December 2024
 * Major refactoring of the logging subsystem.
 * Replaced Serilog with OpenTelemetry 
