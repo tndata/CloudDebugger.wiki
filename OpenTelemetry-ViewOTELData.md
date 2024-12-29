@@ -1,7 +1,8 @@
 # Observing OpenTelemetry Data
 
+
 The Cloud Debugger provides tools for observing OpenTelemetry data, allowing you to view logs, metrics, and traces directly within the application. 
----
+
 
 ## **View OpenTelemetry Logs**
 
