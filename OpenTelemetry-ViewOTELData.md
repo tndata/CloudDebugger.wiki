@@ -19,3 +19,11 @@ The **OpenTelemetry Traces Viewer** enables you to inspect distributed traces ca
 ## **View Prometheus Metrics Endpoint**
 
 The **Prometheus Metrics Endpoint** exposes application metrics in a format compatible with Prometheus. This integration allows you to use Prometheus to scrape metrics and visualize them using dashboards such as Grafana.
+
+
+---
+
+## **Important Note**
+If **Azure Monitor support** is enabled by setting the `APPLICATIONINSIGHTS_CONNECTION_STRING`, the built-in OpenTelemetry viewer tools (logs, metrics, and traces viewers) will be **disabled**. These tools will not receive or display any data, as all telemetry will be directed exclusively to Azure Monitor.
+
+
