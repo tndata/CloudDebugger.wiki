@@ -1,6 +1,12 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
+19-January 2025
+* Introduced the Forwarded Headers Configuration tool, which displays the current configuration of the Forwarded Headers middleware.
+
+15-January 2025
+* Enhanced the Current Request Tool to show details about the raw incoming request before any modifications by the X-Forwarded-* proxy headers.
+
 27-December 2024
 * Added OTLP Exporter support (for Jaeger tracing) and refactored the OpenTelemetry tooling. 
 * Added Support for OpenTelemetry Prometheus metrics endpoint.
