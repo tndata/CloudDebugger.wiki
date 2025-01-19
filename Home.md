@@ -10,7 +10,7 @@
 ## Features
 These are the tools included in the Cloud Debugger.
 
-### HTTP tools
+### HTTP Request and API Tools
 * [[Calling external APIs|CallingAPIs]]
 * [[Current Request viewer|CurrentRequestViewer]]
 * [[Forwarded Headers Configuration|ForwardedHeadersConfiguration]]
