@@ -3,7 +3,10 @@
 ## Overview
 This tool provides an interface for inspecting the current configuration of the Forwarded Headers middleware in an ASP.NET Core application. 
 
-It presents detailed information about various middleware options, allowing you to review how forwarded headers are being handled. The tool does not modify settings but serves as a display for the cIntended Use
+It presents detailed information about various middleware options, allowing you to review how forwarded headers are being handled. The tool does not modify settings.
+
+![image](https://github.com/user-attachments/assets/d5faee00-6334-4f31-b54d-e48843d89be0)
+
 
 
 ## Intended use
