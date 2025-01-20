@@ -1,19 +1,19 @@
 # HTTP(s) Request Viewer
 
 ## Overview
-This tool provides detailed insights into the current HTTP(s) request.
+This tool provides detailed information about the current HTTP(s) request, helping you analyze its content and structure.
 
 ## Purpose
-The tool enables you to examine various details about the current request, including HTTPS information and request headers. In some cases, Azure may append its own headers to incoming requests. This viewer allows you to investigate and explore those additional headers to better understand what has been added.
-
+The viewer lets you inspect various aspects of the current request, such as HTTPS details and request headers. In scenarios where platforms like Azure add their own headers to incoming requests, this tool helps you identify and understand those additions.
 
 # Raw Request details
-Besides displaying the request details, it also captures and displays details about the raw request as it was received by ASP.NET Core. Some middleware modules including the Forwarded Header middleware might modify the incoming request and  this tool tries to display the request before and after these modifications.
+In addition to showing the processed request details, the tool captures and displays the raw request as it was initially received by ASP.NET Core. Middleware, such as the Forwarded Headers middleware, may modify incoming requests. This tool presents both the raw and processed requests for easy comparison.
 
 # Implementation
-The tool depends on a custom middleware module named RawRequestCaptureMiddleware that captures the request early in the pipeline and stores the data in the HttpContext.Items collection. 
+The tool is powered by a custom middleware called **RawRequestCaptureMiddleware**. This middleware runs early in the request pipeline, capturing raw request details and storing them for comparison with the final, processed request.
 
 
+![image](https://github.com/user-attachments/assets/52b55836-d257-49c3-b80e-29ad94b98628)
 
 
 
