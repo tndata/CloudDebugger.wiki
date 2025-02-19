@@ -1,6 +1,9 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
+19-February 2025
+* Added a free disk space tool.
+
 19-January 2025
 * Introduced the Forwarded Headers Configuration tool, which displays the current configuration of the Forwarded Headers middleware.
 
