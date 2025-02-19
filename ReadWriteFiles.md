@@ -1,10 +1,10 @@
-# File System Explorer
+# Read and write files
 
 ## Overview 
-The File System Explorer is a versatile tool designed to interact with the local file system. It allows users to perform essential file operations such as reading, writing, and listing files and directories. It is optimized to work seamlessly in Azure App Services and container-based applications, making it suitable for a wide range of cloud-hosted or on-premises environments. With an easy-to-use interface, the tool is ideal for developers or administrators needing to manage or debug files and directories within an application.
+This is a versatile tool designed to interact with the local file system. It allows users to perform essential file operations such as reading, writing, and listing files and directories. It is optimized to work seamlessly in Azure App Services and container-based applications, making it suitable for a wide range of cloud-hosted or on-premises environments. With an easy-to-use interface, the tool is ideal for developers or administrators needing to manage or debug files and directories within an application.
 
 ## Purpose
-The File System Explorer enables users to:
+This tool enables users to:
 * Browse directories: View the contents of directories, including folders and files.
 * Read and write files: Load and modify file content within the local file system.
 * Create directories: Generate new folders within specified paths.
