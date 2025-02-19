@@ -20,11 +20,6 @@ These are the tools included in the Cloud Debugger.
 * [[Request logger|RequestLogger]]
 * [[Request Sender|RequestSender]]
 
-
-### App Services
-* [[File System|AppServices]]
-* [[Local Cache|AppServices]]
-
 ### Storage tools
 * [[Blob Storage|BlobStorage]]
 * [[File System|FileSystem]]
