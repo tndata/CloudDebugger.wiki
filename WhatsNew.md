@@ -1,6 +1,9 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
+2-March 2025
+* Improved the Blob Storage tool by adding better Hierarchical Namespace support.
+
 19-February 2025
 * Added a free disk space tool.
 
