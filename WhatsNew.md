@@ -1,6 +1,9 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
+18-March 2025
+* Improved the TokenCredential Explorer also to support an optional ClientId.
+
 2-March 2025
 * Improved the Blob Storage tool by adding better Hierarchical Namespace support.
 
