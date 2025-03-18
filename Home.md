@@ -29,7 +29,7 @@ These are the tools included in the Cloud Debugger.
 * [[DefaultAzureCredentials|DefaultAzureCredentials]]
 * [[Credentials Eventlog|CredentialsEventLog]]
 * [[Token Caching|TokenCaching]]
-* [[Token Explorer|TokenExplorer]]
+* [[TokenCredentials Explorer|TokenExplorer]]
 
 ### Diagnostics and system information
 * [[App Configuration|Configuration]]
