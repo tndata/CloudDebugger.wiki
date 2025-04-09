@@ -45,6 +45,7 @@ These are the tools included in the Cloud Debugger.
 * [[Log Analytics Workspace|LogWorkspace]]
 * [[Write to standard output and error | WriteToStdOutErr]]
 * [[OpenTelemetry | OpenTelemetry]]
+* [[Unstructured vs. Structured Logging|Structured Logging]]
 
 
 ### Event and messaging
