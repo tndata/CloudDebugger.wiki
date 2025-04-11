@@ -1,6 +1,9 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
+11-April 2025
+* Various small improvements to the Request And OpenTelemetry tools.
+
 9-April 2025
 * Added Unstructured vs. Structured Logging tool
 
