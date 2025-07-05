@@ -54,11 +54,13 @@ These are the tools included in the Cloud Debugger.
 * [[Queue Storage|QueueStorage]]
 * [[Webhooks|WebHooks]]
 
-
 ### Other
 * [[Caching and CDN|Caching]]
 * [[Health endpoint|Health]]
 * [[Scaleout|Scaleout]]
+
+### AI MCP Server
+* [[MCP Server|McpServer]]
 
 ## Presentations
 * [Slides from my Cloud Debugger presentations](https://github.com/tndata/CloudDebugger/blob/main/Presentations/CloudDebugger%20-%20Presentation.pdf). This slide deck contains example slides for most of the tools.
