@@ -14,7 +14,6 @@ These are the tools included in the Cloud Debugger.
 * [[Calling external APIs|CallingAPIs]]
 * [[Current Request viewer|CurrentRequestViewer]]
 * [[Forwarded Headers Configuration|ForwardedHeadersConfiguration]]
-
 * [[Load Testing | LoadTesting]]
 * [[REST API|RESTAPI]]
 * [[Request logger|RequestLogger]]
