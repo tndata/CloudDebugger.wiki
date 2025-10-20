@@ -8,7 +8,7 @@ This tool is designed to demonstrate the behavior and effects of calling `GetAcc
 This tool analyzes the performance and caching implications of reusing versus recreating DefaultAzureCredentials in real-world applications.
 
 ## Token Caching Behavior Across Credential Types
-oken caching behavior varies across different TokenCredential types. For example, ManagedIdentityCredential caches tokens automatically, while ClientSecretCredential and ClientCertificateCredential do not cache by default and request a new token for each use unless the instance is reused. Reusing the same instance of ClientSecretCredential enables token caching, improving performance by avoiding repeated network requests.
+Token caching behavior varies across different TokenCredential types. For example, ManagedIdentityCredential caches tokens automatically, while ClientSecretCredential and ClientCertificateCredential do not cache by default and request a new token for each use unless the instance is reused. Reusing the same instance of ClientSecretCredential enables token caching, improving performance by avoiding repeated network requests.
 
 The underlying credential provider will determine whether token caching is enabled when using **DefaultAzureCredential**, which aggregates several credential types. Understanding these differences is essential when optimizing performance, as repeated token acquisitions from **Entra ID** can introduce unnecessary latency.
 
