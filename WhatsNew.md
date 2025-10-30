@@ -1,6 +1,9 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
+30-October, 2025
+* Refactored the code for the TokenCredentialsExplorer tool. Preparing for more refactorings.
+
 25-October, 2025
 * Replaced the code in the MyAzureIdentity with the latest source code from the [Azure.Identity](https://github.com/Azure/azure-sdk-for-net/tree/412e07874912c23a853b13a8beaba6acaa5d75b4/sdk/identity/Azure.Identity/src) NuGet packages. Also, improved the logging and added support for the 
 new CredentialTypes (AzurePipelinesCredential and BrokerCredential). Plus some other bug fixes in the identity tools.
