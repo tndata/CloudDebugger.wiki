@@ -1,6 +1,9 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
+31-October, 2025
+* Refactored the Token Credentials Caching tool.
+
 30-October, 2025
 * Refactored the code for the TokenCredentialsExplorer tool. Preparing for more refactorings.
 
