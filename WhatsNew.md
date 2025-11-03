@@ -1,6 +1,9 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
+3-November, 2025
+* Improved the DefaultAzureCredentials tool and internal Azure.Identity logging.
+
 31-October, 2025
 * Refactored the Token Credentials Caching tool.
 
