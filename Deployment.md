@@ -3,7 +3,7 @@
 
 ## Overview
 
-The Cloud Debugger is an ASP.NET Core 9-based application designed for deployment across multiple Azure services. It offers flexibility and support for a variety of hosting options:
+The Cloud Debugger is an ASP.NET Core 10-based application designed for deployment across multiple Azure services. It offers flexibility and support for a variety of hosting options:
 
 - **Azure App Services**
   - Windows
@@ -20,8 +20,10 @@ The Cloud Debugger is an ASP.NET Core 9-based application designed for deploymen
 
 Before deploying the Cloud Debugger, ensure that the following prerequisites are met:
 
+- **.NET 10 SDK**: Required for building the application locally. Download from [dotnet.microsoft.com](https://dotnet.microsoft.com/download).
 - **Docker**: Docker must be up and running to build the container images.
-- **Azure Login**: You must be logged into Azure using PowerShell. Use the command `Connect-AzAccount` to authenticate.
+- **Azure CLI**: Required for deployment scripts. Install from [docs.microsoft.com/cli/azure/install-azure-cli](https://docs.microsoft.com/cli/azure/install-azure-cli). Log in using `az login`.
+- **Azure PowerShell**: You must be logged into Azure using PowerShell. Use the command `Connect-AzAccount` to authenticate.
 
 ## Deployment Scripts
 
