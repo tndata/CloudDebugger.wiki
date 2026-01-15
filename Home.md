@@ -69,3 +69,6 @@ These are the tools included in the Cloud Debugger.
 ## Videos
 * [Introducing the Cloud Debugger and DefaultAzureCredentials deep dive](https://www.youtube.com/watch?v=XgtcmfZwDn4&t=40s). In this video I present the Cloud Debugger tool.
 
+## Training
+CloudDebugger was built as an exercise platform for the [Introduction to Azure for Developers Workshop](https://tn-data.se/courses/introduction-to-azure-for-developers-workshop/).
+
