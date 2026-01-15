@@ -1,6 +1,9 @@
 # What's New
 Stay updated with the latest changes, updates, and improvements in CloudDebugger. This page highlights major enhancements to the project.
 
+15-January, 2026
+* Migrated CloudDebugger and deployment scripts to .NET 10.
+
 3-November, 2025
 * Improved the DefaultAzureCredentials tool and internal Azure.Identity logging.
 
