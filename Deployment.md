@@ -18,7 +18,7 @@ The Cloud Debugger is an ASP.NET Core 10-based application designed for deployme
 
 ## Requirements
 
-Before deploying the Cloud Debugger, ensure that the following prerequisites are met:
+Before deploying the Cloud Debugger, ensure that the following prerequisites are met. See [[Prerequisites]] for full details.
 
 - **.NET 10 SDK**: Required for building the application locally. Download from [dotnet.microsoft.com](https://dotnet.microsoft.com/download).
 - **Docker**: Docker must be up and running to build the container images.

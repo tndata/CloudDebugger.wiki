@@ -1,7 +1,9 @@
 # Cloud Debugger documentation
 
 
-## Deployment
+## Getting Started
+* [[Prerequisites & System Requirements|Prerequisites]]
+* [[Local Development Setup|LocalDevelopment]]
 * [[Deployment guide|Deployment]]
 * [[What's New|WhatsNew]]
 
