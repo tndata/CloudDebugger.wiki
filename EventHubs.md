@@ -105,6 +105,14 @@ Follow these steps to consume events from an Event Hub:
 3. Specify the **consumer group**. By default, this will be set to `"$Default"`, which is the Event Hub's default consumer group.
 4. Click the **Consume Events** button.
 
+### Reading behavior
+
+The exercise is configured for two partitions. The consumer reads across the event hub, but the results page displays only partitions `0` and `1`; events from other partitions are not shown.
+
+Each click starts reading at the earliest retained events. The tool does not save checkpoints, so repeated reads can display the same events. Consuming events does not delete them from the event hub.
+
+The read ends when the SDK returns an empty event after its one-second maximum wait, or when the overall 30-second read limit is reached. Events already collected are displayed when the time limit is reached. This is a snapshot tool rather than a continuously updating monitor.
+
 ### What Happens Next?
 
 Once you submit the form, the tool connects to the Event Hub using the provided connection string and consumer group and begins consuming events. The tool will display the following event details:
@@ -151,6 +159,8 @@ PartitionKey: product
 SequenceNumber: 1002
 
 Body: {"ProductId": 1002, "ProductName": "Product 1002"}
+
+```
 
 This sample output shows events consumed from two partitions (Partition 0 and Partition 1), with each partition displaying its respective events and metadata. This tool shows the two first partitions.
 

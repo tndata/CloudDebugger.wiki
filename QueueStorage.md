@@ -65,6 +65,18 @@ To enable access to the queue using a managed identity, follow these steps:
 5. Assign the selected role to the **Cloud Debugger** managed identity to enable it to interact with the queue as specified.
 
 
+## Receiving messages
+
+1. Open the Queue Storage receiver tool.
+2. Enter the **storage account name** and **queue name** separately, rather than the full queue URL.
+3. Supply a SAS token, or leave it empty to use the configured identity.
+4. Choose whether to **delete messages after reading**. This option is selected by default.
+5. Click the receive button. The tool receives up to 10 messages in one operation and displays **No messages available** when the result is empty.
+
+When deletion is enabled, each received message is deleted after its details have been collected. When deletion is disabled, received messages normally remain invisible for 30 seconds, then become available to receive again. Reading therefore does not permanently remove messages unless deletion is enabled.
+
+The operation has a ten-second time limit. This bounds the request duration; it does not mean the receiver polls for ten seconds when the queue is empty.
+
 ## Resources
 * [Getting Started with Azure Queue Service in .NET](https://github.com/Azure-Samples/storage-queue-dotnet-getting-started)
 * [Queue Storage REST API](https://learn.microsoft.com/en-us/rest/api/storageservices/queue-service-rest-api)

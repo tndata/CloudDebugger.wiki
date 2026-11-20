@@ -20,5 +20,15 @@ After the test is complete, the results will display:
 - Total requests sent.
 - Number of successful requests.
 - Number of failed requests.
-- Any exceptions encountered during the test.
+- Any error that prevents the test from running.
 
+
+## Request counts and time limits
+
+Both the total request count and concurrency must be greater than zero. The tool sends the requested total even when it is not evenly divisible by concurrency, provided the test finishes within its time limit.
+
+Each request has a five-second timeout. The entire test has a three-minute limit; once that limit is reached, the tool stops starting new requests and cancels requests still in progress. The total sent can therefore be lower than the requested total.
+
+`$ID` is replaced independently for each request with a random integer from 1 through 100, inclusive. Values can repeat.
+
+Successful requests have a successful HTTP status code (200–299). Other status codes, request errors, and cancellations of started requests count as failures. Individual request exception details are not listed; the results show aggregate counts.
